@@ -566,8 +566,8 @@ msgid "{recipientName} has been removed from the document \"{documentName}\" by 
 msgstr ""
 
 #: packages/email/templates/document-rejected.tsx
-msgid "{recipientName} has rejected the document '{documentName}'"
-msgstr "{recipientName}님이 '{documentName}' 문서를 거부했습니다."
+msgid "{recipientName} has rejected the document \"{documentName}\""
+msgstr "{recipientName}님이 \"{documentName}\" 문서를 거부했습니다."
 
 #: packages/email/template-components/template-document-recipient-signed.tsx
 msgid "{recipientReference} has completed signing the document."
