@@ -12902,6 +12902,10 @@ msgstr "수신자가 문서를 완료하기 위해 열람해야 합니다."
 msgid "The SES identity has been deleted and recreated with the same keys. DNS records remain unchanged."
 msgstr "SES ID가 삭제된 후 동일한 키로 다시 생성되었습니다. DNS 레코드는 변경되지 않았습니다."
 
+#: packages/email/templates/recipient-removed-from-document.tsx
+msgid "The sender"
+msgstr "발신자"
+
 #: packages/ui/components/document/document-share-button.tsx
 msgid "The sharing link could not be created at this time. Please try again."
 msgstr "현재 공유 링크를 생성할 수 없습니다. 다시 시도해 주세요."

@@ -12902,6 +12902,10 @@ msgstr "收件人必须查看该文档，文档才算完成。"
 msgid "The SES identity has been deleted and recreated with the same keys. DNS records remain unchanged."
 msgstr "SES 身份已被删除并使用相同的密钥重新创建。DNS 记录保持不变。"
 
+#: packages/email/templates/recipient-removed-from-document.tsx
+msgid "The sender"
+msgstr "发件人"
+
 #: packages/ui/components/document/document-share-button.tsx
 msgid "The sharing link could not be created at this time. Please try again."
 msgstr "目前无法创建分享链接。请重试。"

@@ -6695,6 +6695,10 @@ msgstr "Marrësi është i detyruar të nënshkruajë dokumentin që ai të për
 msgid "The recipient is required to view the document for it to be completed."
 msgstr "Marrësi është i detyruar të shikojë dokumentin që ai të përfundohet."
 
+#: packages/email/templates/recipient-removed-from-document.tsx
+msgid "The sender"
+msgstr "Dërguesi"
+
 #: packages/ui/components/document/document-share-button.tsx
 msgid "The sharing link could not be created at this time. Please try again."
 msgstr "Lidhja e shpërndarjes nuk mund të krijohej në këtë moment. Ju lutemi provoni përsëri."
