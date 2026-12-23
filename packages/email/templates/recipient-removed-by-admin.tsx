@@ -23,7 +23,7 @@ export const RecipientRemovedByAdminEmailTemplate = ({
   const previewText =
     audience === 'recipient'
       ? msg`You have been removed from the document "${documentName}" by an administrator.`
-      : msg`${recipientName} has been removed from the document "${documentName}" by an administrator.`;
+      : msg`${{ recipientName: recipientName || recipientEmail }} has been removed from the document "${documentName}" by an administrator.`;
 
   return (
     <Html>
