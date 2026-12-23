@@ -1,4 +1,5 @@
 import { DocumentReminderEmailTemplate } from '@documenso/email/templates/document-reminder';
+import { OrganisationInviteEmailTemplate } from '@documenso/email/templates/organisation-invite';
 import { RecipientRole } from '@prisma/client';
 import { createElement } from 'react';
 import { describe, expect, it } from 'vitest';
@@ -10,6 +11,22 @@ const reminder = createElement(DocumentReminderEmailTemplate, {
   documentName: 'Service Agreement.pdf',
   signDocumentLink: 'https://documenso.com/sign/example',
   role: RecipientRole.SIGNER,
+});
+
+describe('OrganisationInviteEmailTemplate', () => {
+  it('names the sender when there is one', async () => {
+    const invite = createElement(OrganisationInviteEmailTemplate, {
+      assetBaseUrl: 'http://localhost:3000',
+      baseUrl: 'http://localhost:3000',
+      senderName: 'Maria Garcia',
+      organisationName: 'Acme Legal',
+      token: 'example-token',
+    });
+
+    const { text } = await renderForTest(invite);
+
+    expect(text).toContain('by Maria Garcia');
+  });
 });
 
 describe('DocumentReminderEmailTemplate', () => {
