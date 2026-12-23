@@ -11,20 +11,22 @@ import { TemplateFooter } from '../template-components/template-footer';
 export type DocumentCancelEmailTemplateProps = Partial<TemplateDocumentCancelProps>;
 
 export const RecipientRemovedFromDocumentTemplate = ({
-  inviterName = 'Lucas Smith',
+  inviterName,
   documentName = 'Open Source Pledge.pdf',
   assetBaseUrl = 'http://localhost:3002',
 }: DocumentCancelEmailTemplateProps) => {
   const { _ } = useLingui();
 
-  const previewText = msg`${inviterName} has removed you from the document ${documentName}.`;
+  const previewText = inviterName
+    ? _(msg`${inviterName} has removed you from the document ${documentName}.`)
+    : `${_(msg`You have been removed from a document`)}: ${documentName}`;
 
   return (
     <Html>
       <Head />
 
       <Body className="mx-auto my-auto bg-background font-sans">
-        <Preview>{_(previewText)}</Preview>
+        <Preview>{previewText}</Preview>
 
         <Section>
           <Container className="mx-auto mt-8 mb-2 max-w-xl rounded-lg border border-border border-solid p-4 backdrop-blur-sm">
@@ -35,10 +37,17 @@ export const RecipientRemovedFromDocumentTemplate = ({
 
               <Section>
                 <Text className="mx-auto mb-0 max-w-[80%] text-center font-semibold text-foreground text-lg">
-                  <Trans>
-                    {inviterName} has removed you from the document
-                    <br />"{documentName}"
-                  </Trans>
+                  {inviterName ? (
+                    <Trans>
+                      {inviterName} has removed you from the document
+                      <br />"{documentName}"
+                    </Trans>
+                  ) : (
+                    <>
+                      <Trans>You have been removed from a document</Trans>
+                      <br />"{documentName}"
+                    </>
+                  )}
                 </Text>
               </Section>
             </Section>
