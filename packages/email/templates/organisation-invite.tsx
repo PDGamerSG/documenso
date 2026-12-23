@@ -53,11 +53,13 @@ export const OrganisationInviteEmailTemplate = ({
                 {organisationName}
               </div>
 
-              <Text className="my-1 text-center text-base">
-                <Trans>
-                  by <span className="text-foreground">{senderName}</span>
-                </Trans>
-              </Text>
+              {senderName && (
+                <Text className="my-1 text-center text-base">
+                  <Trans>
+                    by <span className="text-foreground">{senderName}</span>
+                  </Trans>
+                </Text>
+              )}
 
               <Section className="mt-6 mb-6 text-center">
                 <Button
