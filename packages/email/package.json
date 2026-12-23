@@ -14,7 +14,8 @@
   "scripts": {
     "dev": "react-router dev --config preview/vite.config.ts",
     "preview:build": "react-router build --config preview/vite.config.ts",
-    "clean": "rimraf node_modules"
+    "clean": "rimraf node_modules",
+    "test": "vitest run"
   },
   "dependencies": {
     "@documenso/nodemailer-resend": "6.0.1",
