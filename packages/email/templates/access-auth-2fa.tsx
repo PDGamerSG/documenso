@@ -43,7 +43,7 @@ export const AccessAuth2FAEmailTemplate = ({
                 documentTitle={documentTitle}
                 code={code}
                 userEmail={userEmail}
-                userName={userName}
+                userName={userName || userEmail}
                 expiresInMinutes={expiresInMinutes}
                 assetBaseUrl={assetBaseUrl}
               />
