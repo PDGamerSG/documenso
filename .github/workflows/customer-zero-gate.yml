@@ -34,8 +34,14 @@ jobs:
       - name: Install dependencies
         run: npm ci --ignore-scripts
 
+      # Same version as vitest in the lockfile.
+      - name: Install coverage provider
+        run: |
+          npm install --no-save --ignore-scripts @vitest/coverage-v8@4.1.12
+          git diff --exit-code -- package.json package-lock.json
+
       - name: Run email render tests
-        run: npx vitest run
+        run: npx vitest run --coverage
         working-directory: packages/email
 
       - name: SonarQube scan
