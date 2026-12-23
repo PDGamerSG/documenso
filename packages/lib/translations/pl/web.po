@@ -566,7 +566,7 @@ msgid "{recipientName} has been removed from the document \"{documentName}\" by 
 msgstr "Administrator usunął użytkownika {recipientName} z dokumentu „{documentName}”."
 
 #: packages/email/templates/document-rejected.tsx
-msgid "{recipientName} has rejected the document '{documentName}'"
+msgid "{recipientName} has rejected the document \"{documentName}\""
 msgstr "Użytkownik {recipientName} odrzucił dokument „{documentName}”"
 
 #: packages/email/template-components/template-document-recipient-signed.tsx

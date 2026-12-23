@@ -330,8 +330,8 @@ msgid "{recipientName} {action} a document by using one of your direct links"
 msgstr "{recipientName} {action} një dokument duke përdorur një nga lidhjet e drejtpërdrejta"
 
 #: packages/email/templates/document-rejected.tsx
-msgid "{recipientName} has rejected the document '{documentName}'"
-msgstr "{recipientName} ka refuzuar dokumentin '{documentName}'"
+msgid "{recipientName} has rejected the document \"{documentName}\""
+msgstr "{recipientName} ka refuzuar dokumentin \"{documentName}\""
 
 #: packages/email/template-components/template-document-recipient-signed.tsx
 msgid "{recipientReference} has completed signing the document."
