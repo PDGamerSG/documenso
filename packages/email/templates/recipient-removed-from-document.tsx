@@ -11,11 +11,12 @@ import { TemplateFooter } from '../template-components/template-footer';
 export type DocumentCancelEmailTemplateProps = Partial<TemplateDocumentCancelProps>;
 
 export const RecipientRemovedFromDocumentTemplate = ({
-  inviterName = 'Lucas Smith',
+  inviterName: providedInviterName,
   documentName = 'Open Source Pledge.pdf',
   assetBaseUrl = 'http://localhost:3002',
 }: DocumentCancelEmailTemplateProps) => {
   const { _ } = useLingui();
+  const inviterName = providedInviterName || _(msg`The sender`);
 
   const previewText = msg`${inviterName} has removed you from the document ${documentName}.`;
 

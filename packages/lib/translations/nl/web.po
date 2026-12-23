@@ -12902,6 +12902,10 @@ msgstr "De ontvanger moet het document bekijken voordat het kan worden voltooid.
 msgid "The SES identity has been deleted and recreated with the same keys. DNS records remain unchanged."
 msgstr "De SES-identiteit is verwijderd en opnieuw aangemaakt met dezelfde sleutels. De DNS-records blijven ongewijzigd."
 
+#: packages/email/templates/recipient-removed-from-document.tsx
+msgid "The sender"
+msgstr "De afzender"
+
 #: packages/ui/components/document/document-share-button.tsx
 msgid "The sharing link could not be created at this time. Please try again."
 msgstr "De deellink kon op dit moment niet worden aangemaakt. Probeer het opnieuw."
