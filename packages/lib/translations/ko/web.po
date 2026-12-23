@@ -15912,8 +15912,8 @@ msgid "You have reached your document limit. <0>Upgrade your account to continue
 msgstr "문서 한도에 도달했습니다. <0>계정을 업그레이드해 계속 사용하세요!</0>"
 
 #: packages/email/templates/document-rejection-confirmed.tsx
-msgid "You have rejected the document '{documentName}'"
-msgstr "'{documentName}' 문서를 거부했습니다."
+msgid "You have rejected the document \"{documentName}\""
+msgstr "\"{documentName}\" 문서를 거부했습니다."
 
 #: apps/remix/app/components/embed/embed-document-rejected.tsx
 #: apps/remix/app/routes/_recipient+/sign.$token+/rejected.tsx

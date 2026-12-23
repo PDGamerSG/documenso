@@ -15912,8 +15912,8 @@ msgid "You have reached your document limit. <0>Upgrade your account to continue
 msgstr "Je hebt je documentlimiet bereikt. <0>Upgrade je account om verder te gaan!</0>"
 
 #: packages/email/templates/document-rejection-confirmed.tsx
-msgid "You have rejected the document '{documentName}'"
-msgstr "Je hebt het document '{documentName}' geweigerd"
+msgid "You have rejected the document \"{documentName}\""
+msgstr "Je hebt het document \"{documentName}\" geweigerd"
 
 #: apps/remix/app/components/embed/embed-document-rejected.tsx
 #: apps/remix/app/routes/_recipient+/sign.$token+/rejected.tsx

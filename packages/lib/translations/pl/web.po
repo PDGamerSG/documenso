@@ -15912,7 +15912,7 @@ msgid "You have reached your document limit. <0>Upgrade your account to continue
 msgstr "Osiągnięto maksymalną liczbę dokumentów. <0>Ulepsz konto, aby kontynuować!</0>"
 
 #: packages/email/templates/document-rejection-confirmed.tsx
-msgid "You have rejected the document '{documentName}'"
+msgid "You have rejected the document \"{documentName}\""
 msgstr "Dokument „{documentName}” został odrzucony"
 
 #: apps/remix/app/components/embed/embed-document-rejected.tsx
