@@ -32,6 +32,20 @@ export default defineConfig({
   },
   test: {
     include: ['tests/**/*.test.ts', 'tests/**/*.test.tsx'],
+    coverage: {
+      provider: 'v8',
+      // Templates load files from `../lib`, outside this root.
+      allowExternal: true,
+      include: [
+        'templates/**/*.{ts,tsx}',
+        'template-components/**/*.{ts,tsx}',
+        '**/packages/lib/**/*.{ts,tsx}',
+      ],
+      exclude: ['**/*.test.ts', '**/*.test.tsx', '**/tests/**', '**/node_modules/**'],
+      reportsDirectory: 'coverage',
+      // SonarQube needs paths relative to the repository root.
+      reporter: [['lcovonly', { projectRoot: fromHere('../..') }]],
+    },
     // The first render compiles the templates, which can exceed 5s on a busy machine.
     testTimeout: 30_000,
     hookTimeout: 30_000,
