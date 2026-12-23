@@ -38,9 +38,11 @@ export const TemplateDocumentReminder = ({
           </Trans>
         </Text>
 
-        <Text className="my-1 text-center text-base text-muted-foreground">
-          <Trans>Hi {recipientName},</Trans>
-        </Text>
+        {recipientName && (
+          <Text className="my-1 text-center text-base text-muted-foreground">
+            <Trans>Hi {recipientName},</Trans>
+          </Text>
+        )}
 
         <Text className="my-1 text-center text-base text-muted-foreground">
           {match(role)
