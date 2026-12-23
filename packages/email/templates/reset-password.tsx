@@ -14,12 +14,13 @@ export type ResetPasswordTemplateProps = Partial<TemplateResetPasswordProps> & {
 };
 
 export const ResetPasswordTemplate = ({
-  userName = 'Lucas Smith',
+  userName: providedUserName = 'Lucas Smith',
   userEmail = 'lucas@documenso.com',
   assetBaseUrl = 'http://localhost:3002',
   source = 'RESET',
 }: ResetPasswordTemplateProps) => {
   const { _ } = useLingui();
+  const userName = providedUserName || userEmail;
 
   const previewText = source === 'RESET' ? msg`Password Reset Successful` : msg`Your password was changed`;
 
